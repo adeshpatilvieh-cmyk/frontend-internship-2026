@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Registration & Feedback</title>
+</head>
+<body>
+    <div>
+        <h1>Internship Registration Form</h1>
+        <p>Fill in your details to register for the Internship</p>
+    </div>
+
+    <div>
+        <form>
+            <h2>Personal Information</h2>
+            <label for="name">Full Name:</label>
+            <input id="name" type="text" placeholder="Enter your full name"
+             minlength="5" required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input id="email" type="email" placeholder="Enter your Email" required>
+
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input id="password" type="password" placeholder="Enter Password" minlength="6" required>
+
+            <br><br>
+
+            <label for="no">Phone Number:</label>
+            <input id="no" type="tel" placeholder="Enter your 10 digit number" required>
+
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input id="dob" type="date" required>
+
+            <br><br>
+
+            <label for="course">Select your Course:</label>
+            <select id="course" required>
+                <option value="">Select your Course</option>
+                <option value="IT">Information Technology</option>
+                <option value="CS">Computer Science</option>
+                <option value="civil">Civil</option>
+                <option value="other">Other</option>
+            </select>
+
+            <br><br>
+
+            <p>Intership Mode</p>
+            <input id="remote" type="radio" value="remote" name="Internship Mode">
+            <label for="remote">Remote</label>
+            <input id="onsite" type="radio" value="onsite" name="Internship Mode">
+            <label for="onsite">Onsite</label>
+            <input id="hybrid" type="radio" value="hybrid" name="Internship Mode">
+            <label for="hybrid">Hybrid</label>
+
+            <br><br>
+
+            <p>Select your Skills</p>
+            <input id="html" type="checkbox" value="html">
+            <label for="html">HTML</label>
+            <input id="css" type="checkbox" value="css">
+            <label for="css">CSS</label>
+            <input id="javascript" type="checkbox" value="javascript">
+            <label for="javascript">JavaScript</label>
+
+            <br><br>
+            <hr>
+
+            <h2>Internship Feedback</h2>
+            <label for="rating">Rate your Experience</label>
+            <select id="rating" required>
+                <option value="">--Select Rating--</option>
+                <option value="excellent">Excellent</option>
+                <option value="good">Good</option>
+                <option value="Average">Average</option>
+                <option value="poor">Poor</option>
+            </select>
+            
+            <br><br>
+
+            <label for="feedback">Your Feedback:</label>
+            <br>
+            <textarea id="feedback"  rows="5"
+            cols="40" placeholder="Write your feedback here"></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit Form</button>
+            <button type="reset">Reset Form</Button>
+
+        </form>
+    </div>
+    
+</body>
+</html>
