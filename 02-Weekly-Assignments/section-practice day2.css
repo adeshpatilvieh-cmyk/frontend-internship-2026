@@ -1,0 +1,57 @@
+body{
+    font-family:Arial;
+    background-color: white;
+    color: white;
+}
+
+/*hero background*/
+.hero {
+    text-align: center;
+    color: white;
+    background-color: navy;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.hero h1{
+    color: white;
+}
+
+nav a{
+    color:purple;
+}
+
+.About-section{
+    background-color: lightblue;
+    border: 1px solid blanchedalmond;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px;
+}
+
+/*skills section*/
+.skills-section{
+    background-color: lightgreen;
+    border:1px solid blanchedalmond;
+    border-radius:12px ;
+    padding:20px;
+    margin: 20px;
+}
+
+/*contact section*/
+.Contact-Section{
+    background-color: peachpuff;
+    border:1px solid white;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px;
+}
+
+/*headings*/
+h2{
+    color: gray;
+}
+
+h3{
+    color:brown;
+}
