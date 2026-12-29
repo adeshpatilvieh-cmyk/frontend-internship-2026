@@ -1,0 +1,39 @@
+/*Element selector*/
+h1 {
+    color:blue;
+}
+
+h2 {
+    color:green;
+}
+
+h3 {
+    color:orange;
+}
+
+p {
+    color:grey;
+}
+
+/* class selector */
+
+.About-section h2 {
+    color:purple;
+}
+
+.skills-section h2 {
+    color:teal;
+}
+
+.Contact-section h2 {
+    color:pink;
+}
+
+/* id selector */
+#about p {
+    color:brown;
+}
+
+#contact p{
+    color:darkblue;
+}
