@@ -1,0 +1,55 @@
+body{
+    background-color: white;
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background-color:navy;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+nav{
+    margin: 15px;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+}
+
+.hero{
+    background-color: lightblue;
+    text-align: center;
+    padding: 12px;
+}
+
+h2{
+    color: navy;
+}
+
+.card{
+    background-color: white;
+    border:1px solid lightsteelblue;
+    border-radius: 10px;
+    padding: 20px;
+    margin:20px;
+    width: 90%;
+}
+
+.project-card {
+    background-color: lavender;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+footer{
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
